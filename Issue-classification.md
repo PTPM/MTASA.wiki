@@ -1,6 +1,4 @@
-All reported [issues](https://github.com/PTPM/MTASA/issues) should be classified using two tags. One for impact/urgency.
-
-## Impact/Urgency: How game-breaking is the issue?
+All reported [issues](https://github.com/PTPM/MTASA/issues) may be classified using tags. The following tags relate to the impact and urgency of an issue. In other words: how game-breaking is the issue?
 
 | Tag      | Description                                               |
 | -------- | --------------------------------------------------------- |
